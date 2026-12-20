@@ -1,0 +1,151 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+   
+}
+
+
+/*==========================
+ Navbar
+==========================*/
+
+.navbar{
+    background:black;
+    padding:8px 0;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:700;
+    color:white !important;
+}
+
+.nav-link{
+    color:#636161 !important;
+    margin-left:20px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:blue!important;
+}
+
+
+
+/*==========================
+ Hero
+==========================*/
+
+section{
+    padding:80px 0;
+}
+
+.display-4{
+    color:#5C3D2E;
+}
+
+.lead{
+    color:#666;
+    line-height:1.8;
+}
+
+.btn-dark{
+    background:#5C3D2E;
+    border:none;
+}
+
+.btn-dark:hover{
+    background:#3E2723;
+}
+
+.btn-outline-dark:hover{
+    background:#5C3D2E;
+}
+
+
+.feature-card{
+   
+    border-radius:12px;
+    padding:35px 25px;
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+    transition:.4s;
+    cursor:pointer;
+    height:100%;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 12px 28px rgba(0,0,0,.18);
+}
+
+.icon-box{
+    font-size:45px;
+}
+
+.feature-card h5{
+    margin-bottom:12px;
+    font-weight:450;
+}
+
+.feature-card p{
+    font-size:16px;
+    color:#666;
+    margin-bottom:0;
+}
+
+
+.car-card{
+    border:1px solid #e5e5e5;
+    transition:.4s;
+    overflow:hidden;
+}
+
+.car-card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.car-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+}
+
+.card-title{
+    font-weight:450;
+}
+
+.btn-outline-primary{
+    border-radius:4px;
+}
+
+.testimonial-card{
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+footer{
+    background:#1b1b1b;
+}
+
+footer h5{
+    color:#fff;
+}
+
+footer small{
+    color:#ccc;
+}
+
+section p{
+    font-size:19px;
+    line-height:1.9;
+    color:#666;
+}
+
